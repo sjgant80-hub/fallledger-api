@@ -1,0 +1,11 @@
+version: '3.9'
+services:
+  fallledger:
+    build: .
+    image: ai-native-solutions/fallledger-api:1.0.0
+    container_name: fallledger-api
+    ports:
+      - "8787:8787"
+    volumes:
+      - ./data:/data
+    restart: unless-stopped
