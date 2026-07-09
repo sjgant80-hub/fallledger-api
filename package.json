@@ -1,40 +1,23 @@
 {
   "name": "@ai-native-solutions/fallledger-api",
   "version": "1.0.0",
-  "description": "HTTP API wrapper around fallledger-sdk. Express server exposing the sovereign double-entry ledger over REST.",
+  "description": "fallledger HTTP API · Express wrapper around @ai-native-solutions/fallledger-sdk",
   "type": "module",
-  "main": "src/server.js",
-  "bin": {
-    "fallledger-api": "src/server.js"
-  },
-  "files": [
-    "src",
-    "README.md",
-    "LICENSE",
-    "Dockerfile",
-    "docker-compose.yml"
-  ],
+  "main": "src/index.js",
+  "files": ["src", "README.md", "LICENSE", "Dockerfile", "docker-compose.yml"],
   "scripts": {
-    "start": "node src/server.js",
-    "test": "node src/smoke.js"
+    "start": "node src/index.js"
   },
-  "dependencies": {
-    "@ai-native-solutions/fallledger-sdk": "^1.0.0",
-    "express": "^4.19.2"
-  },
-  "keywords": [
-    "accounting",
-    "ledger",
-    "double-entry",
-    "rest",
-    "api",
-    "express"
-  ],
-  "author": "AI Native Solutions",
+  "keywords": ["fallledger", "api", "http", "express", "ai-native-solutions"],
+  "author": "AI-Native Solutions",
   "license": "MIT",
   "repository": {
     "type": "git",
     "url": "https://github.com/sjgant80-hub/fallledger-api.git"
+  },
+  "dependencies": {
+    "express": "^4.19.0",
+    "@ai-native-solutions/fallledger-sdk": "^1.0.0"
   },
   "publishConfig": {
     "access": "public"
